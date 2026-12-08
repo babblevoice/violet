@@ -1,0 +1,6 @@
+# Kept out of the image build, which compiles a clean copy of the tree. A
+# build directory from a local cmake run (the build suite makes build/) holds a
+# CMakeCache.txt naming this machine's paths, which cmake in the image refuses.
+# Git's own files are not needed to build.
+build/
+**/.git

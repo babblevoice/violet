@@ -1,5 +1,9 @@
 # Violet - Lightweight STUN/TURN server
 
+![Nightly tests](https://github.com/babblevoice/violet/actions/workflows/nightly.yml/badge.svg)
+
+babblevoice's fork, built as `tinpotnick/violet`, the web stack's STUN server. [AGENTS.md](AGENTS.md) says how it is tested and released; the rest of this README is upstream's.
+
 [![License: GPL v2 or later](https://img.shields.io/badge/License-GPL_v2_or_later-blue.svg)](https://www.gnu.org/licenses/old-licenses/gpl-2.0.en.html)
 [![Build](https://github.com/paullouisageneau/violet/actions/workflows/build.yml/badge.svg)](https://github.com/paullouisageneau/violet/actions/workflows/build.yml)
 [![Docker](https://img.shields.io/docker/v/paullouisageneau/violet/latest?color=2497ed&label=Docker)](https://hub.docker.com/repository/docker/paullouisageneau/violet)
